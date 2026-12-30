@@ -1,8 +1,11 @@
 # OptiZarkMenyoo for PS4 (GTA V `CUSA00411` v1.57, GoldHEN PRX)
 
+<a href="https://ibb.co/278jdYxz"><img src="https://i.ibb.co/Z6Hhx15Q/menu.jpg" alt="menu" border="0"></a>
+<a href="https://ibb.co/6RYbwsXd"><img src="https://i.ibb.co/Rp2PbHj5/sub.jpg" alt="sub" border="0"></a>
+
 OptiZarkMenyoo is a modified version of the PS4 port of [MenyooSP](https://github.com/MAFINS/MenyooSP) with a new menu theme and category layout, plus the Network menu from MenyooMP.
 
-> **Status:** 1.0 builds but has not been tested on a console.
+> **Status:** 1.0 builds and has been tested on a 13.52 pro console on gta 1.57 cusa00411.
 >
 > It does not create sessions or connect to GTA Online. Use it in Story Mode or in private sessions where everyone has agreed, not on official online services.
 
